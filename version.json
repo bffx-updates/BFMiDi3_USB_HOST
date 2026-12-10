@@ -1,11 +1,11 @@
 {
-  "version": "4.8",
+  "version": "4.9",
   "files": [
     {
       "path": "bootloader.bin",
       "address": 0,
       "size": 13616,
-      "sha256": "1a9091638ba89c7f186acb8d2399c9812aa3239eab6d57a8484b21dd79073581"
+      "sha256": "a93c68b81f922e91c46ba6ff102ac746467313575dfe421029249e28b78cf150"
     },
     {
       "path": "partition-table.bin",
@@ -16,8 +16,8 @@
     {
       "path": "app.bin",
       "address": 65536,
-      "size": 1004160,
-      "sha256": "e9c5dc0e3d7861e0ac82451528b6cdf6567be9875e42c97c9a7c94a6fdbc3a3d"
+      "size": 1006576,
+      "sha256": "1c7f96ec8cdd23a55e6ddd651ca266c461e52850f0e6becb5406b1353d5fbd23"
     }
   ]
 }
