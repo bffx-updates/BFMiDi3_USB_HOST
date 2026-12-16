@@ -1,5 +1,5 @@
 {
-  "version": "4.11",
+  "version": "4.12",
   "files": [
     {
       "path": "bootloader.bin",
@@ -16,8 +16,8 @@
     {
       "path": "app.bin",
       "address": 65536,
-      "size": 1007552,
-      "sha256": "6b5f7cd32875fe4e11d4d6329fd0d9522e4c8414f0c61fa9d5d7e9034a900666"
+      "size": 1008992,
+      "sha256": "f4671e960bb8149c3c01aea06fd87b818c6da752978e82fddba4cc3b3a0d5b97"
     }
   ]
 }
